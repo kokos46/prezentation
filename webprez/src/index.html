@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Most — Презентация</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="extra.css" />
+  <link rel="stylesheet" href="custom.css" />
+</head>
+<body>
+
+  <!-- ===== СЦЕНА ===== -->
+  <div id="scene">
+    <!-- Фон без моста -->
+    <img class="bg-without" src="src/withoutmost.png" alt="" />
+
+    <!-- Контейнер для 12 сегментов моста -->
+    <div id="bridge"></div>
+
+    <!-- Готовый мост (появляется только на финальном слайде 13) -->
+    <img class="bg-with" src="src/withmost.png" alt="" />
+
+    <div class="vignette"></div>
+  </div>
+
+  <!-- ===== СЛАЙДЫ ===== -->
+  <div id="slides">
+
+    <section class="slide slide-title active" data-index="0">
+      <div class="glass title-card">
+        <h1>MOST</h1>
+        <p class="subtitle">Прямой канал в лабиринте сетей</p>
+      </div>
+    </section>
+
+    <section class="slide" data-index="1" data-segment="1">
+      <div class="glass info-card card-wide card-tall">
+        <span class="badge">01 / Проблема</span>
+        <h2>Проблема</h2>
+
+        <div class="card-layout cols-2" style="margin-top: 24px;">
+
+          <!-- Левая секция: текст проблемы -->
+            <div class="card-section chart-section">
+              <h3>Доля упоминаний по проблемам</h3>
+            <div class="chart" id="problem-chart"></div>
+        </div>
+
+
+          <!-- Правая секция: разбита на 3 подсекции -->
+          <div class="card-subgrid">
+            <div class="card-section">
+              <h3>Боль №1</h3>
+              <p>Медленная скорость передачи данных в предприятии.</p>
+            </div>
+            <div class="card-section">
+              <h3>Боль №2</h3>
+              <p>Нестабильность ЦОДов -> сбои и взломы при передачи данных</p>
+            </div>
+            <div class="card-section">
+              <h3>Боль №3</h3>
+              <p>Устаревшая инфраструктура сети.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-index="2" data-segment="2">
+  <div class="glass info-card card-wide card-tall">
+    <span class="badge">02 / Решение</span>
+    <h2>Решение - МОСТ</h2>
+    <div class="card-layout cols-2" style="margin-top: 24px;">
+      <div class="card-section feat">
+        <span class="feat-num">01</span>
+        <h3>Возможность №1</h3>
+        <p>Обмен файлами и сообщениями внутри сети предприятия.</p>
+      </div>
+      <div class="card-section feat">
+        <span class="feat-num">02</span>
+        <h3>Возможность №2</h3>
+        <p>Без интернета. Без облака. Данные не покидают контур.</p>
+      </div>
+      <div class="card-section feat">
+        <span class="feat-num">03</span>
+        <h3>Возможность №3</h3>
+        <p>Отправил → коллега подтвердил → файл пошёл напрямую.</p>
+      </div>
+      <div class="card-section feat">
+        <span class="feat-num">04</span>
+        <h3>Возможность №4</h3>
+        <p>Сервер компании только знакомит. Содержимое не видит.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="slide" data-index="3" data-segment="3">
+  <div class="glass info-card card-wide card-tall">
+    <span class="badge">03 / Технологии</span>
+    <h2>Технологии разработки ПО</h2>
+    <div class="card-layout stack-layout" style="margin-top: 10px;">
+
+      <div class="card-col old">
+        <h3 class="col-title">Старый стэк <span class="stk-tag">было</span></h3>
+        <div class="card-subgrid">
+          <div class="card-section">
+            <h3>Ядро</h3>
+            <p>Язык программирования - C++.</p>
+            <p>Фреймворк - QT.</p>
+          </div>
+          <div class="card-section">
+            <h3>Сеть</h3>
+            <p>Модуль, отвечающий за передачу данных - QtNetwork.</p>
+          </div>
+          <div class="card-section">
+            <h3>Графика</h3>
+            <p>Модуль, отвечающий за отрисовку графики - QML.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="arrow-chip">→</div>
+
+      <div class="card-col new">
+        <h3 class="col-title">Новый стэк <span class="stk-tag">стало</span></h3>
+        <div class="card-subgrid">
+          <div class="card-section">
+            <h3>Ядро</h3>
+            <p>Язык программирования - Rust.</p>
+            <p>Библиотеки - Serde, Orion, tray-icon, notify-rust.</p>
+          </div>
+          <div class="card-section">
+            <h3>Сеть</h3>
+            <p>Библиотека, отвечающая за передачу данных - Tokio.</p>
+          </div>
+          <div class="card-section">
+            <h3>Графика</h3>
+            <p>Библиотека, отвечающая за отрисовку графики - lced.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <section class="slide" data-index="4" data-segment="4">
+  <div class="glass info-card card-wide market-card">
+    <span class="badge">04 / Рынок</span>
+    <h2>Наш анализ рынка показывает:</h2>
+
+    <div class="market-grid">
+      <div class="card-section stat-hero">
+        <div class="stat-num"><span data-count="11.98" data-decimals="2">11,98</span><small>%</small></div>
+        <p>Развитие IT-рынка под МСП</p>
+      </div>
+
+      <div class="market-points">
+        <div class="card-section point">
+          <span class="point-n">02</span>
+          <p>Разрыв в использовании облаков между малым и средним бизнесом.</p>
+        </div>
+        <div class="card-section point">
+          <span class="point-n">03</span>
+          <p>Малый и средний бизнес заинтересован в информационной оснащенности.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="slide" data-index="5" data-segment="5">
+  <div class="glass info-card card-wide biz-card">
+    <span class="badge">05 / Бизнес-модель</span>
+    <h2>Бизнес-модель</h2>
+
+    <div class="card-layout biz-layout">
+
+      <div class="card-section biz-audience">
+        <h3>Целевая аудитория</h3>
+        <div class="kpis">
+          <div class="kpi"><b>до 150</b><span>сотрудников<br>(на начальной стадии)</span></div>
+          <div class="kpi"><b>0,5–50 ГБ</b><span>файлы, которые компания<br>регулярно передаёт</span></div>
+        </div>
+        <div class="chips"><span>IT</span><span>Услуги</span><span>Медиа</span><span>Производство</span></div>
+      </div>
+
+      <div class="biz-channels">
+        <h3>Работаем по трём системам продвижения</h3>
+        <div class="card-section channel"><span class="ch-n">1</span><p>Прямой контакт с потребителями.</p></div>
+        <div class="card-section channel"><span class="ch-n">2</span><p>Ведение социальных сетей.</p></div>
+        <div class="card-section channel"><span class="ch-n">3</span><p>Бонусы и скидки за раннее сотрудничество.</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <section class="slide" data-index="6" data-segment="6">
+      <div class="glass info-card card-wide card-econ">
+        <div class="econ-head">
+        <span class="badge">06 / Экономика</span>
+        <h2>Экономика проекта</h2>
+      </div>
+
+      <div class="card-section econ-chart-section">
+        <h3>МСП: модель спроса и предложения — базовое и сценарные равновесия</h3>
+        <div class="econ-chart" id="econ-chart"></div>
+      </div>
+
+      <div class="card-section econ-tariffs">
+        <h3>Тарифы</h3>
+        <ul class="tariff-list">
+          <li><span class="t-name">2 человека</span><span class="t-dots"></span><span class="t-price">&nbsp;750&nbsp;₽<small>/ч</small></span></li>
+          <li><span class="t-name">100 человек</span><span class="t-dots"></span><span class="t-price">&nbsp;210&nbsp;₽<small>/ч</small></span></li>
+          <li><span class="t-name">500 человек</span><span class="t-dots"></span><span class="t-price">&nbsp;180&nbsp;₽<small>/ч</small></span></li>
+        </ul>
+      </div>
+    </div>
+    </section>
+
+    <section class="slide" data-index="7" data-segment="7">
+  <div class="roadmap">
+
+    <!-- Левая карточка -->
+    <div class="glass info-card roadmap-card-left">
+      <span class="badge">01 / Скорость</span>
+      <h2>Итоги замеров передачи файла в 1 ГБ</h2>
+      <div class="speed">
+        <div class="spd" style="--w:100%; --i:0"><div class="spd-top"><span>MAX</span><b>12 минут</b></div><div class="spd-bar"><i></i></div></div>
+        <div class="spd" style="--w:83.3%; --i:1"><div class="spd-top"><span>ВК</span><b>10 минут</b></div><div class="spd-bar"><i></i></div></div>
+        <div class="spd" style="--w:75%; --i:2"><div class="spd-top"><span>Telegram</span><b>9 минут</b></div><div class="spd-bar"><i></i></div></div>
+        <div class="spd us" style="--w:14.6%; --i:3"><div class="spd-top"><span>МОСТ</span><b>1м 45 сек</b></div><div class="spd-bar"><i></i></div></div>
+        <div class="spd" style="--w:12.5%; --i:4"><div class="spd-top"><span>Локальная папка</span><b>1м 30 сек</b></div><div class="spd-bar"><i></i></div></div>
+      </div>
+    </div>
+
+    <!-- Центральная карточка (ниже) -->
+    <div class="glass info-card roadmap-card-center">
+      <span class="badge">02 / Безопасность </span>
+      <h2>Технологии защиты наших потребителей</h2>
+      <ul class="iconlist sec">
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4.5" y="9" width="11" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7 9V6.8a3 3 0 0 1 6 0V9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>Bscrypt</span></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4.5" y="9" width="11" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7 9V6.8a3 3 0 0 1 6 0V9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>SHA-256</span></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4.5" y="9" width="11" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7 9V6.8a3 3 0 0 1 6 0V9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>Сервер-маяк</span></li>
+      </ul>
+    </div>
+
+    <!-- Правая карточка -->
+    <div class="glass info-card roadmap-card-right">
+      <span class="badge">03 / Доступность</span>
+      <h2>Наши шаги навстречу</h2>
+      <ul class="iconlist">
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 10.5l2.8 2.8L14.2 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Легко купить.</span></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 10.5l2.8 2.8L14.2 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Не вызывает трудностей при переходе.</span></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 10.5l2.8 2.8L14.2 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Лёгкий и понятный интерфейс.</span></li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+    <section class="slide" data-index="8" data-segment="8">
+  <div class="glass info-card card-wide card-table">
+    <span class="badge">08 / Конкуренты</span>
+    <h2>Конкуренты</h2>
+
+    <div class="table-wrap">
+      <table class="compare">
+        <thead>
+          <tr>
+            <th scope="col">Название / критерий</th>
+            <th scope="col" class="us">Мост</th>
+            <th scope="col">Astra Disk<br>MFlash</th>
+            <th scope="col">Outlook<br>Slack</th>
+            <th scope="col">Почты,<br>мессенджеры</th>
+            <th scope="col">Яндекс Диск<br>Google Диск</th>
+            <th scope="col">Файловые шары</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Конфиденциальность</th>
+            <td class="us"><span class="mark yes">+</span></td>
+            <td><span class="mark mid">±</span></td>
+            <td><span class="mark no">−</span></td>
+            <td><span class="mark yes">+</span></td>
+            <td><span class="mark yes">+</span></td>
+            <td><span class="mark no">−</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Стабильность и производительность</th>
+            <td class="us"><span class="mark yes">+</span></td>
+            <td><span class="mark no">−</span></td>
+            <td><span class="mark no">−</span></td>
+            <td><span class="mark no">−</span></td>
+            <td><span class="mark no">−</span></td>
+            <td><span class="mark no">−</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Удобство передачи файлов</th>
+            <td class="us"><span class="mark yes">+</span></td>
+            <td><span class="mark no">−</span></td>
+            <td><span class="mark no">−</span></td>
+            <td><span class="mark no">−</span></td>
+            <td><span class="mark yes">+</span></td>
+            <td><span class="mark yes">+</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Работа без интернета</th>
+            <td class="us"><span class="mark yes">+</span></td>
+            <td><span class="mark no">−</span></td>
+            <td><span class="mark no">−</span></td>
+            <td><span class="mark no">−</span></td>
+            <td><span class="mark no">−</span></td>
+            <td><span class="mark yes">+</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Фактор доверия</th>
+            <td class="us"><span class="mark no">−</span></td>
+            <td><span class="mark yes">+</span></td>
+            <td><span class="mark no">−</span></td>
+            <td><span class="mark yes">+</span></td>
+            <td><span class="mark yes">+</span></td>
+            <td><span class="mark yes">+</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Передача файлов вне контура</th>
+            <td class="us"><span class="mark no">−</span></td>
+            <td><span class="mark yes">+</span></td>
+            <td><span class="mark yes">+</span></td>
+            <td><span class="mark yes">+</span></td>
+            <td><span class="mark yes">+</span></td>
+            <td><span class="mark no">−</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+    <section class="slide" data-index="9" data-segment="9">
+  <div class="glass info-card card-full card-team">
+    <span class="badge">09 / Команда</span>
+    <h2>Команда</h2>
+
+    <div class="card-layout team-layout" style="margin-top: 20px;">
+
+      <!-- Сейчас -->
+      <div class="card-section team-panel">
+        <h3>Сейчас <span class="team-count">2 человека</span></h3>
+        <div class="tree-wrap">
+          <div class="tree">
+            <ul>
+              <li>
+                <div class="node root"><b>Сергей</b><span>Руководитель проекта</span></div>
+                <ul>
+                  <li><div class="node"><b>Константин</b><span>Разработчик</span></div></li>
+                  <li class="soft"><div class="node soft"><b>Кристина</b><span>Экономист-маркетолог</span></div></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="team-arrow">→</div>
+
+      <!-- После получения юр. лица -->
+      <div class="card-section team-panel">
+        <h3>После получения юр. лица <span class="team-count">8 человек</span></h3>
+        <div class="tree-wrap">
+          <div class="tree after">
+            <ul>
+              <li>
+                <div class="node root"><b>Сергей</b><span>Руководитель проекта</span></div>
+                <ul>
+
+                  <!-- IT-отдел -->
+                  <li>
+                    <div class="node"><b>Константин</b><span>Руководитель IT-отдела</span></div>
+                    <ul>
+                      <li><div class="node"><b>Сотрудник 1</b><span>IT-отдел</span></div></li>
+                      <li><div class="node"><b>Сотрудник 2</b><span>IT-отдел</span></div></li>
+                    </ul>
+                  </li>
+
+                  <!-- Отдел бухгалтерии -->
+                  <li>
+                    <div class="node dept"><b>Отдел бухгалтерии</b></div>
+                    <ul>
+                      <li><div class="node"><b>Юрист</b></div></li>
+                      <li><div class="node"><b>Экономист</b></div></li>
+                      <li><div class="node"><b>Маркетолог</b></div></li>
+                      <li><div class="node"><b>Бухгалтер</b></div></li>
+                    </ul>
+                  </li>
+
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <section class="slide" data-index="10" data-segment="10">
+  <div class="rm">
+
+    <div class="rm-stage s1">
+      <span class="rm-seg"><i></i></span>
+      <span class="rm-node now">1</span>
+      <span class="rm-stem"></span>
+      <div class="glass rm-card rm-now">
+        <span class="badge">01 / Инновация</span>
+        <h2>Переработка стэка</h2>
+        <ul class="bullets"><li>Переход с архитектуры QT на Rust</li><li>Создание собственных модулей на новом стэке</li><li>Доработка ПО до идеала</li></ul>
+      </div>
+    </div>
+
+    <div class="rm-stage s2">
+      <span class="rm-seg dashed"><i></i></span>
+      <span class="rm-node">2</span>
+      <span class="rm-stem"></span>
+      <div class="glass rm-card">
+        <span class="badge">02 / В ближайшем будущем</span>
+        <h2>Добавление киллер-фич</h2>
+        <ul class="bullets"><li>Возможность передачи за контур с той же эффективностью</li><li>Адаптация ПО под разные виды предприятий</li></ul>
+      </div>
+    </div>
+
+    <div class="rm-stage s3">
+      <span class="rm-node future">3</span>
+      <span class="rm-stem"></span>
+      <div class="glass rm-card rm-future">
+        <span class="badge">03 / Будущее</span>
+        <h2>Дальняя цель</h2>
+        <ul class="bullets"><li>Создание новых совместимых приложений</li><li>Освоение новых рынков сбыта</li></ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    <section class="slide" data-index="11" data-segment="11">
+  <div class="glass info-card card-wide invest-card">
+    <span class="badge">11 / Инвестиции</span>
+    <h2>Инвестиции</h2>
+
+    <div class="card-layout invest-layout">
+
+      <!-- Сколько нужно -->
+      <div class="card-section invest-ask">
+        <h3>Сумма инвестиций</h3>
+        <div class="ask-sum"><span class="ph">1</span><small>млн ₽</small></div>
+      </div>
+
+      <!-- На что пойдут средства -->
+      <div class="card-section invest-use">
+        <h3>На что пойдут средства</h3>
+        <div class="use-wrap">
+          <div class="donut-box">
+            <div class="donut-sweep">
+              <div class="donut" style="background: conic-gradient(#ffffff 0 88%, #cfcfd6 88% 95%, #9a9aa4 95% 97%, #66666f 97% 100%);"></div>
+            </div>
+            <div class="donut-label">Бюджет</div>
+          </div>
+          <ul class="legend">
+            <li style="--c:#ffffff; --i:0"><i></i><span>Заработная плата сотрудникам</span><b>88%</b></li>
+            <li style="--c:#cfcfd6; --i:1"><i></i><span>Оформление ООО</span><b>7%</b></li>
+            <li style="--c:#9a9aa4; --i:2"><i></i><span>Цифровая архитектура</span><b>2%</b></li>
+            <li style="--c:#66666f; --i:3"><i></i><span>Фонд развития и маркетинга</span><b>3%</b></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Результат для инвестора -->
+      <div class="card-section invest-res">
+        <h3>Результат для инвестора</h3>
+        <ul class="res-list">
+          <li><span>Окупаемость через</span><b><span class="ph">7</span> месяца</b></li>
+          <li><span>Выход на рынок через</span><b><span class="ph">3</span> месяца</b></li>
+          <li><span>Общие расходы за полгода</span><b><span class="ph">952.800</span> ₽</b></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <section class="slide" data-index="12" data-segment="12">
+  <div class="glass info-card final-card final-center">
+    <span class="badge">12 / Финал</span>
+    <h2>Мост построен</h2>
+    <div class="final-line"></div>
+    <p>Спасибо, что прошли с нами этот путь!</p>
+  </div>
+</section>
+
+    <section class="slide" data-index="13">
+  <div class="glass info-card final-card final-center">
+    <span class="badge">Финал</span>
+    <h2>Мост построен</h2>
+    <div class="final-line"></div>
+    <p>Мы будем ждать ваших вопросов и предложений.</p>
+  </div>
+</section>
+
+  </div>
+
+  <div id="nav">
+    <button id="prev" aria-label="Назад">←</button>
+    <div id="counter">01 / 13</div>
+    <button id="next" aria-label="Вперёд">→</button>
+  </div>
+
+  <div id="progress">
+    <div id="progress-fill"></div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="extra.js"></script>
+</body>
+</html>
