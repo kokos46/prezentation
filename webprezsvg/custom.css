@@ -1,0 +1,424 @@
+
+/* ============================================================
+   MOST — custom.css
+   Дополнительные правки поверх style.css + extra.css.
+   Сохраняет существующий glassmorphism и анимации.
+   ============================================================ */
+
+/* ---------- 1. Спикер / CEO на титульном слайде ---------- */
+.title-card {
+  position: relative;
+  padding-bottom: 78px;
+}
+
+.speaker-tag {
+  position: absolute;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  white-space: nowrap;
+  color: #e6e6ec;
+  opacity: .9;
+}
+
+.speaker-tag .speaker-role {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #a8a8b2;
+}
+
+.speaker-tag strong {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  color: #ffffff;
+}
+
+/* ---------- 2. QR источника на слайде «Проблема» ---------- */
+.problem-card {
+  position: relative;
+}
+
+.problem-card > .badge {
+  padding-right: 130px;
+}
+
+.problem-source {
+  position: absolute;
+  top: 25px;
+  right: 32px;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 9px 6px 6px;
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 14px;
+  background: rgba(255,255,255,.055);
+  box-shadow:
+    0 8px 28px rgba(0,0,0,.22),
+    inset 0 1px 0 rgba(255,255,255,.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.problem-source img {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.problem-source span {
+  max-width: 72px;
+  font-size: 9px;
+  line-height: 1.25;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #bfc0c8;
+}
+
+/* ---------- 4. TAM / SAM / SOM на рынке ---------- */
+.market-card {
+  min-height: 0;
+}
+
+.tam-sam-som {
+  margin-top: 18px;
+}
+
+.market-size-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 9px;
+}
+
+.market-size-head .badge {
+  margin: 0;
+}
+
+.market-size-hint {
+  font-size: 10px;
+  letter-spacing: .06em;
+  color: #8f9099;
+}
+
+.market-size-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.market-size-card {
+  min-height: 94px;
+  padding: 14px 17px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 13px;
+  align-items: center;
+}
+
+.market-size-card .size-label {
+  grid-row: span 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.28);
+  background: rgba(255,255,255,.08);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+
+.market-size-card .size-value {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: clamp(16px, 1.5vw, 21px);
+  font-weight: 650;
+  color: #fff;
+}
+
+.market-size-card p {
+  margin: 1px 0 0;
+  font-size: 11px;
+  line-height: 1.25;
+  color: #a9a9b2;
+}
+
+/* ---------- 5. Логотип Талдинской ПТУ ---------- */
+.biz-audience {
+  position: relative;
+  padding-right: 138px;
+}
+
+.ptu-logo {
+  position: absolute;
+  top: 17px;
+  right: 18px;
+  width: 104px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 9px;
+  border: 1px solid rgba(255,255,255,.13);
+  border-radius: 14px;
+  background: rgba(255,255,255,.055);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.1);
+}
+
+.ptu-logo img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* ---------- 6. Услуги в экономике проекта ---------- */
+.card-econ {
+  padding-bottom: 20px;
+}
+
+.econ-services {
+  margin-top: 12px;
+  padding: 11px 16px 9px;
+}
+
+.services-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 5px;
+}
+
+.services-head h3 {
+  margin: 0;
+}
+
+.services-head > span {
+  font-size: 10px;
+  color: #8f9099;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.service-row {
+  min-height: 27px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 5px 3px;
+  border-top: 1px solid rgba(255,255,255,.07);
+}
+
+.service-row span {
+  flex: 1;
+  min-width: 0;
+  font-size: 12px;
+  color: #dfe0e6;
+}
+
+.service-row b {
+  flex: 0 0 auto;
+  font-size: 12px;
+  font-weight: 650;
+  color: #fff;
+}
+
+/* ---------- 7. Killer features на слайде конкурентов ---------- */
+.card-table {
+  padding-bottom: 20px;
+}
+
+.killer-features {
+  margin-top: 14px;
+  padding: 13px 16px 14px;
+  border: 1px solid rgba(255,255,255,.13);
+  border-radius: 18px;
+  background: rgba(255,255,255,.045);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.08);
+}
+
+.killer-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 9px;
+}
+
+.killer-head .badge {
+  margin: 0;
+}
+
+.killer-head > span:last-child {
+  font-size: 11px;
+  color: #9fa0a9;
+}
+
+.killer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+}
+
+.killer-item {
+  min-height: 66px;
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 10px 11px;
+  border-radius: 13px;
+  border: 1px solid rgba(255,255,255,.09);
+  background: rgba(255,255,255,.035);
+}
+
+.killer-item > span {
+  flex: 0 0 auto;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  color: #fff;
+  opacity: .7;
+}
+
+.killer-item p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.35;
+  color: #e2e2e8;
+}
+
+/* Анимация остаётся в стиле существующей презентации */
+.slide.active .speaker-tag {
+  animation: xIn .6s cubic-bezier(.65,0,.35,1) .45s both;
+}
+
+.slide.active .problem-source {
+  animation: xIn .5s cubic-bezier(.65,0,.35,1) .35s both;
+}
+
+.slide.active .market-size-card:nth-child(1) {
+  animation: xIn .5s cubic-bezier(.65,0,.35,1) .7s both;
+}
+.slide.active .market-size-card:nth-child(2) {
+  animation: xIn .5s cubic-bezier(.65,0,.35,1) .82s both;
+}
+.slide.active .market-size-card:nth-child(3) {
+  animation: xIn .5s cubic-bezier(.65,0,.35,1) .94s both;
+}
+
+.slide.active .killer-item:nth-child(1) {
+  animation: xIn .45s cubic-bezier(.65,0,.35,1) .55s both;
+}
+.slide.active .killer-item:nth-child(2) {
+  animation: xIn .45s cubic-bezier(.65,0,.35,1) .67s both;
+}
+.slide.active .killer-item:nth-child(3) {
+  animation: xIn .45s cubic-bezier(.65,0,.35,1) .79s both;
+}
+.slide.active .killer-item:nth-child(4) {
+  animation: xIn .45s cubic-bezier(.65,0,.35,1) .91s both;
+}
+
+/* Узкие экраны */
+@media (max-width: 900px) {
+  .speaker-tag {
+    bottom: 18px;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+  }
+
+  .problem-source {
+    top: 18px;
+    right: 18px;
+    transform: scale(.9);
+    transform-origin: top right;
+  }
+
+  .market-size-grid,
+  .killer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .market-size-head {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .biz-audience {
+    padding-right: 22px;
+  }
+
+  .ptu-logo {
+    position: relative;
+    top: auto;
+    right: auto;
+    margin: -4px 0 12px auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slide.active .speaker-tag,
+  .slide.active .problem-source,
+  .slide.active .market-size-card,
+  .slide.active .killer-item {
+    animation: none;
+  }
+}
+
+/* ---------- 6.1 Тарифы + услуги в один ряд ---------- */
+.card-econ {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: 12px;
+  row-gap: 0;
+}
+
+.card-econ > .econ-head,
+.card-econ > .econ-chart-section {
+  grid-column: 1 / -1;
+}
+
+.card-econ > .econ-tariffs,
+.card-econ > .econ-services {
+  width: auto;
+  min-width: 0;
+  margin-top: 12px;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.card-econ > .econ-tariffs {
+  grid-column: 1;
+}
+
+.card-econ > .econ-services {
+  grid-column: 2;
+}
+
+@media (max-width: 760px) {
+  .card-econ {
+    grid-template-columns: 1fr;
+  }
+
+  .card-econ > .econ-tariffs,
+  .card-econ > .econ-services {
+    grid-column: 1;
+  }
+}
